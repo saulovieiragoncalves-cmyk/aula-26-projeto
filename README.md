@@ -11,8 +11,13 @@
   const botão = document.querySelector("button");
   botão.addEventListener("click",botãoClicado)
   function botãoClicado() {
-  console. log("fui clicado");
-  let texto = botão.querySelector("span");
-  texto.textContent++;
+    console. log("fui clicado");
+    let texto = botão.querySelector("span");
+  if (curtiu === false) {
+  
   }
+  texto.textContent++
+  
+     }
+  });
 </script>
